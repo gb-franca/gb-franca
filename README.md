@@ -1,51 +1,76 @@
-<h1 align="center">Olá! Eu sou o Gabriel <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"> </h1>
-<h3 align="center">Estudante de Bacharelado em TI (UFRN) e Desenvolvedor Mobile com foco em Flutter</h3>
+<h1 align="center">
+  Olá! Eu sou o Gabriel 
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">
+</h1>
+
+<h3 align="center">
+  Estudante de Bacharelado em Tecnologia da Informação (UFRN) <br>
+  Desenvolvedor Web Júnior | Full Stack em formação
+</h3>
 
 ---
 
 <h4 align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-fran%C3%A7a-628074228/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielfranca08@gmail.com)
+<a href="https://www.linkedin.com/in/gabriel-fran%C3%A7a-628074228/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+<a href="mailto:gabrielfranca08@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
 
 </h4>
 
-
 ## 📖 Sobre Mim
 
--   🎓 Estudante de **Bacharelado em Tecnologia da Informação** na UFRN.
--   📱 Foco principal em **Desenvolvimento Mobile**, atuando com **Flutter** e **Dart**.
--   🚀 Buscando ativamente **oportunidades de estágio** e projetos desafiadores na área Mobile.
--   💡 Possuo base em Web (HTML, CSS, JS) e conhecimento em Swift UI, Python e C.
--   💬 Disposto a colaborar e discutir sobre o ecossistema do **Desenvolvimento Mobile** e estrutura de projetos.
+- 🎓 Estudante de **Bacharelado em Tecnologia da Informação** na UFRN.
+- 💻 Foco em **Desenvolvimento Web Full Stack**, com atuação prática em **HTML, CSS e JavaScript**.
+- 📚 Estudo contínuo de **React, Angular, .NET Core e Java (Spring Boot)** por meio de projetos práticos de estudo.
+- 📱 Conhecimento complementar em **Desenvolvimento Mobile com Flutter e Dart**.
+- 🔄 Utilizo este GitHub para consolidar aprendizados em **front-end, back-end e APIs REST**.
+- 🤝 Experiência em **monitoria de inclusão digital com idosos**, com interesse em desenvolver soluções tecnológicas centradas nas pessoas.
 
 ##
- 
+
 <h4 align="center">
-    
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=for-the-badge&logo=swift&logoColor=white)
-    
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-    
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-    
+
+<!-- Front-end Web -->
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white">
+
+<br>
+
+<!-- Back-end -->
+<img src="https://img.shields.io/badge/.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
+<img src="https://img.shields.io/badge/Java%20Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
+
+<br>
+
+<!-- Mobile (complementar) -->
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white">
+
+<br>
+
+<!-- Ferramentas -->
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+<img src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=white">
+
 </h4>
 
 ##
 
 <div align="center">
 
-![Github Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gb-franca&theme=github_dark)
-![Top languages by repo](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gb-franca&theme=github_dark) ![Top languages by commit](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=gb-franca&theme=github_dark)
-![Github Status Card](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=gb-franca&theme=github_dark)
-![Productivity time card](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gb-franca&theme=github_dark&utcOffset=-3)
-
-##
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gb-franca&theme=github_dark">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gb-franca&theme=github_dark">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=gb-franca&theme=github_dark">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gb-franca&theme=github_dark">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gb-franca&theme=github_dark&utcOffset=-3">
 
 </div>

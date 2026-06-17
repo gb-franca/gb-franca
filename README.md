@@ -5,7 +5,7 @@
 
 <h3 align="center">
   Estudante de Bacharelado em Tecnologia da Informação (UFRN) <br>
-  Desenvolvedor Web Júnior | Full Stack em formação
+  Desenvolvedor em formação
 </h3>
 
 ---
@@ -23,14 +23,14 @@
 
 ## 📖 Sobre Mim
 
-- 🎓 Estudante de **Bacharelado em Tecnologia da Informação** na UFRN.
-- 💻 Foco em **Desenvolvimento Web Full Stack**, com atuação prática em **HTML, CSS e JavaScript**.
-- 📚 Estudo contínuo de **React, Angular, .NET Core e Java (Spring Boot)** por meio de projetos práticos de estudo.
-- 📱 Conhecimento complementar em **Desenvolvimento Mobile com Flutter e Dart**.
-- 🔄 Utilizo este GitHub para consolidar aprendizados em **front-end, back-end e APIs REST**.
-- 🤝 Experiência em **monitoria de inclusão digital com idosos**, com interesse em desenvolver soluções tecnológicas centradas nas pessoas.
+- 🎓 Estudante de **Bacharelado em Tecnologia da Informação** na UFRN (Previsão de formatura: Dezembro/2028).
+- 💻 Atuo como **Desenvolvedor Web Freelancer** (França Serviços de TI), criando portais institucionais e soluções sob medida.
+- 📱 Foco em **Desenvolvimento Mobile com Flutter e Dart**, além de sólida experiência em tecnologias web como **React, Node.js e WordPress**.
+- 🔬 Desenvolvedor freelancer responsável pelo desenvolvimento do portal do laboratório **LAIRE** e do projeto **RespiraSaúde** da UFRN.
+- 🤝 Atuação voluntária como membro da **IEEE Computer Society Student Branch** na UFRN.
+- 👴 **Monitor voluntário no projeto PROEIDI**, auxiliando na inclusão digital e ensino de tecnologia (smartphones e IA) para idosos.
 
-##
+## 🛠️ Tecnologias e Ferramentas
 
 <h4 align="center">
 
@@ -39,17 +39,16 @@
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white">
 
 <br>
 
-<!-- Back-end -->
-<img src="https://img.shields.io/badge/.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
-<img src="https://img.shields.io/badge/Java%20Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
+<!-- Back-end & CMS -->
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white">
 
 <br>
 
-<!-- Mobile (complementar) -->
+<!-- Mobile -->
 <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
 <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white">
 
@@ -58,12 +57,12 @@
 <!-- Ferramentas -->
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+<img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white">
 <img src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=white">
 
 </h4>
 
-##
+## 📊 Estatísticas
 
 <div align="center">
 

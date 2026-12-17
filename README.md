@@ -15,6 +15,7 @@
   <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="36" height="36">
 </p><p align="center">
   Natal, RN &nbsp;·&nbsp;
+  <a href="https://gb-franca.github.io/portfolio/">Portfólio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/gabriel-fran%C3%A7a-628074228/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:gabrielfranca08@gmail.com">E-mail</a>
 </p>
